@@ -103,7 +103,7 @@
   window.demoReset = function () { try { localStorage.removeItem(KEY); } catch (e) {} location.reload(); };
 
   function clone(o) { return JSON.parse(JSON.stringify(o)); }
-  function gate(p) { if (String(p) !== PASS_OK) throw new Error(NG); }
+  function gate(p) { /* 体験版は合言葉なしで入れる（2026-12-11） */ }
   function ym(d) { return String(d || '').slice(0, 7); }
   function money(r) {
     if (r.pay === '日給') return Number(r.price || 0) + Number(r.park || 0);

@@ -117,7 +117,7 @@
     var d = new Date(), p = function (n) { return (n < 10 ? '0' : '') + n; };
     return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate()) + ' ' + p(d.getHours()) + ':' + p(d.getMinutes());
   }
-  function gate(pass) { if (String(pass) !== PASS_OK) throw new Error(NG); }
+  function gate(pass) { /* 体験版は合言葉なしで入れる（2026-12-11） */ }
   function formGet(id) {
     var db = load();
     for (var i = 0; i < db.forms.length; i++) if (db.forms[i].id === String(id)) return db.forms[i];

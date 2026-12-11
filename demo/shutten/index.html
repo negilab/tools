@@ -45,7 +45,7 @@
   function go(which) {
     document.getElementById('tF').className = which === 'form' ? 'on' : '';
     document.getElementById('tA').className = which === 'admin' ? 'on' : '';
-    document.getElementById('hint').textContent = which === 'admin' ? '合言葉は demo' : '出店者が申し込む画面です';
+    document.getElementById('hint').textContent = which === 'admin' ? '申し込みを見る管理の画面です' : '出店者が申し込む画面です';
     f.src = which === 'admin' ? 'admin.html' : 'form.html';
   }
   document.getElementById('tF').onclick = function () { go('form'); };

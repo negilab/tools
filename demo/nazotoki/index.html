@@ -84,7 +84,7 @@
     tP.setAttribute('aria-pressed', which === 'play' ? 'true' : 'false');
     tA.setAttribute('aria-pressed', which === 'admin' ? 'true' : 'false');
     document.getElementById('hint').textContent =
-      which === 'admin' ? '合言葉は demo' : 'なまえを入れて始めます';
+      which === 'admin' ? '進みぐあいを見る運営の画面です' : 'なまえを入れて始めます';
     try { on.contentWindow.focus(); } catch (e) {}
   }
   tP.onclick = function () { go('play'); };

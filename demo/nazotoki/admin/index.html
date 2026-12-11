@@ -4838,7 +4838,7 @@ if (isReception()) {
   bindSettings();
   (function start() {
     var p = loadPass();
-    if (p) tryPass(p, true); else showGate('');
+    tryPass(p, true);   /* 体験版は合言葉なしで入れる（2026-12-11） */
   })();
 }
 </script>

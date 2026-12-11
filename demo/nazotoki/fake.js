@@ -123,7 +123,7 @@
   };
 
   function clone(o) { return JSON.parse(JSON.stringify(o)); }
-  function gate(p) { if (String(p) !== PASS_OK) throw new Error(NG); }
+  function gate(p) { /* 体験版は合言葉なしで入れる（2026-12-11） */ }
   function pack(d) {
     var bin = new TextEncoder().encode(JSON.stringify(d));
     var s = '';
